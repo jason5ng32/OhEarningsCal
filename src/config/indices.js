@@ -8,7 +8,7 @@ export const INDICES = [
     expectedCount: 30,
     source: {
       type: 'wikipedia',
-      url: 'https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average',
+      url: 'https://en.wikipedia.org/wiki/List_of_Dow_Jones_Industrial_Average_companies',
       tableId: 'constituents',
     },
   },
@@ -18,7 +18,7 @@ export const INDICES = [
     expectedCount: 100,
     source: {
       type: 'wikipedia',
-      url: 'https://en.wikipedia.org/wiki/Nasdaq-100',
+      url: 'https://en.wikipedia.org/wiki/List_of_NASDAQ-100_companies',
       tableId: 'constituents',
     },
   },
